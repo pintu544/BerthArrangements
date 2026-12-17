@@ -1,6 +1,6 @@
 const mongoose = require('mongoose');
 const mongoAtlasUri =
-  "mongodb+srv://pintu870:LIL709VUQY0S1yhm@cluster0.inxx8yi.mongodb.net/test";
+  "mongodb://localhost:27017/app";
 
 mongoose.connect(
 mongoAtlasUri,
